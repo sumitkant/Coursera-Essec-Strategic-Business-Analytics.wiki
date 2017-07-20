@@ -1,6 +1,9 @@
+# Introduction
+
 Strategic Business Analytics involves developing skills in IT, Analytics, Business and Communications in different functions and sectors. This course focuses on finding What is the actual problem we want to solve? And how can we make our conclusions really convincing, actionable, and efficient? The main focus of this course will be to create value by making actionable recommendations based on data analysis to solve current business issues.
 
-## 1. Finding Groups within Data
+# Finding Groups within Data
+## 1. What is it?
 Finding groups within data and distinguishing observation in your data set that are similar from those that are different. 
 
 ### 1.1 Why is it important?
@@ -29,4 +32,18 @@ In order to achieve max efficiency these three categories will be produced and s
 1. Horses supply chain will be organized as _"make to stock"_. They'll be made quickly available for sales by forecasting the demands, and preparing the production in advance. It may seem expensive to keep everything in stock, but the benefits cover largely the costs. Because sales are expected to be high, and the risk of inaccurate forecast is low
 2. Crickets supply chain, will be _"made to order"_. We'll wait to have an order before starting the production process. Since the sales are small so we want to reduce the risks by producing the goods, only if the order is made by the end of the chain
 3. Bulls will be treated on a _case by case basis_. It's okay because there are only a few of them. Things may difficult to anticipate, but their return may be high.
+
+## 3. Hierarchical Clustering
+
+It is important to find the right balance between treating similar cases similarly, and different cases specifically. From a clustering perspective, we want to maximize the similarity within the clusters, and maximize the dissimilarity between clusters. In statistics, the similarity is very often measured with the distance between observations, for instance, Euclidean distance. `hclust` in R, for a given number of groups identifies the optimal clusters. It can easily handle multiple dimensions.
+
+### 3.1 Optimal number of Clusters?
+1. Selecting the number of groups as a parameter of `hclust`
+2. Rely on common sense and business criteria to decide on the number of clusters, while ensuring that clusters you pick are still statistically relevant. For example, in supply chain example,we decided to keep only three groups because the splits along those axes are easy to communicate.
+
+### 3.2 Example
+**Problem**
+
+You're an HR manager of a big consulting company. and that you're concerned by the number of employees leaving the firm. As an HR manager, you want to retain your best employees within the company but you cannot follow-up with each one of them too often as that would be very time consuming. 
+
 
