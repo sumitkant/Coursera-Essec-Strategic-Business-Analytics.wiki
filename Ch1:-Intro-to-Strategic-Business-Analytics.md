@@ -1,27 +1,32 @@
 Strategic Business Analytics involves developing skills in IT, Analytics, Business and Communications in different functions and sectors. This course focuses on finding What is the actual problem we want to solve? And how can we make our conclusions really convincing, actionable, and efficient? The main focus of this course will be to create value by making actionable recommendations based on data analysis to solve current business issues.
 
-## Finding Groups within Data
+## 1. Finding Groups within Data
 Finding groups within data and distinguishing observation in your data set that are similar from those that are different. 
 
-### Why is it important?
+### 1.1 Why is it important?
 he objective is to find the right **balance between similarities and differences**. On the one hand we want to treat similar cases in a similar way to benefit from economies of scale. But on the other hand, we want to treat different cases in a different way to improve your actions' effectiveness. Doing so we **improve the business efficiency**.
 
-### Examples
+### 1.2 Examples
 1. Product manager, willing to understand better how to serve your customers. 
 2. Supply and logistics manager was willing to organize his company's stock management more efficiently.
 3. HR manager wiling to see whether there are patterns in the behavior of the employees leaving your company. 
 
-## Basic Clustering
-### Problem
+## 2. Basic Clustering
+### 2.1 Problem
 Imagine that you're working as a supply and logistics manager, and want to organize your supply chain more efficiently. 
 You realize that you have some products, with sales that are more variable than others. It's impacting your ability to deliver the right goods at the right time. 
 
-### Options
+### 2.2 Options
 On the one hand, you could decide to maintain huge stocks for all your products, and you would ensure product availability by doing so. But it would be really expensive to implement in practice. On the other hand, you could wait up to the last minute, before deciding on the production which would be cheaper, but your ability to deliver the product on time would be negatively impacted. 
 
-### Simplistic Approach
+### 2.3 Simplistic Approach
 Analyze the question along two dimensions. Plot the _average daily sales_ of SKU, as a function of the _volatility of daily sales_ of this SKU. The volatility can be measured with coefficient of variation which is standard deviation of sales, divided by the mean sales for this SKU. Now we can cluster the groups into three cases.
-1. Horses: SKUs with high sales and low variability
-2. Bulls: SKUs with high sales and high variability
-3. Cricket: Low sales & low variability. They are small but can jump unexpectedly.
+1. **Horses**: SKUs with high sales and low variability
+2. **Bulls**: SKUs with high sales and high variability
+3. **Cricket**: Low sales & low variability. They are small but can jump unexpectedly.
+
+In order to achieve max efficiency these three categories will be produced and stocked diffrently. For instance
+1. Horses supply chain will be organized as _"make to stock"_. They'll be made quickly available for sales by forecasting the demands, and preparing the production in advance. It may seem expensive to keep everything in stock, but the benefits cover largely the costs. Because sales are expected to be high, and the risk of inaccurate forecast is low
+2. Crickets supply chain, will be _"made to order"_. We'll wait to have an order before starting the production process. Since the sales are small so we want to reduce the risks by producing the goods, only if the order is made by the end of the chain
+3. Bulls will be treated on a _case by case basis_. It's okay because there are only a few of them. Things may difficult to anticipate, but their return may be high.
 
