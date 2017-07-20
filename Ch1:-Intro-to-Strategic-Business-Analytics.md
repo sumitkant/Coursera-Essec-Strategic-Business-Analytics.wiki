@@ -44,6 +44,23 @@ It is important to find the right balance between treating similar cases similar
 ### 3.2 Example
 **Problem**
 
-You're an HR manager of a big consulting company. and that you're concerned by the number of employees leaving the firm. As an HR manager, you want to retain your best employees within the company but you cannot follow-up with each one of them too often as that would be very time consuming. 
+You're an HR manager of a big consulting company. and that you're concerned by the number of employees leaving the firm. As an HR manager, you want to retain your best employees within the company but you cannot follow-up with each one of them too often as that would be very time consuming.
+
+**Variables Collected during Exit Interview**
+
+* Employee satisfaction
+* Last project evaluation
+* Number of collected projects
+* Average number of hours worked per month
+* time spent with company
+* newborn in the last one year
+
+Normalize the variables by mean centering and diving by standard deviation. and apply `hclust`.
+
+** Interpreting the Results** 
+
+We can do ANOVA (Analysis of Variance) by let's try to notice the most prominent differences and cluster them
+1. Low Performance: 
+2. Burned Ones: The second segment has a low level of satisfaction. The good evaluations worked on lot of project, has a good utilization rate, and has been in the company for a long time. 
 
 
