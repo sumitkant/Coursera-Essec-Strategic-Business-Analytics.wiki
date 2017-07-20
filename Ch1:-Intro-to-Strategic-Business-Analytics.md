@@ -60,8 +60,20 @@ Normalize the variables by mean centering and diving by standard deviation. and 
 ** Interpreting the Results** 
 
 We can do ANOVA (Analysis of Variance) by let's try to notice the most prominent differences and cluster them
-1. Low Performance: 
-2. Burned Ones: The second segment has a low level of satisfaction. The good evaluations worked on lot of project, has a good utilization rate, and has been in the company for a long time. 
-3. 
+1. **Low Performance**: didn't do many projects on average and was underutilized. Spent lower tenure in the company
+2. **Burned Ones**: The second segment has a low level of satisfaction. The good evaluations worked on lot of project, has a good utilization rate, and has been in the company for a long time. 
+3. **High Potential**: very similar to the second segment, with good evaluations and high utilization. But in contrast, they are very satisfied.
+4. **Misc Segment**: doesn't have any distinctive characteristics
 
+** Comment on Actionable Variables **
+
+* _newborn_: This variable is not actionable as the company cannot do control a newborn. This is an exogenous variable and should not have been included in the first place. On the other hand, company can try to develop some parental policies to help the employees cope with work and newborn simultaneously.
+* _satisfaction level_: This variable is a consequence of all other factors. So it has to be seen as a consequence and not as the driver of managerial impact. 
+* _number of projects done_ or the _utilization_, for instance, can directly be acted upon 
+
+** Conclusions **
+
+* **Low performers**: It is may not be the priority to retain them
+* **Burned Out**: Something needs to be done quickly. The manager should have anticipated the situation and helped those employees to take a step a back proactively.
+* **High Potential**; Those employees have probably been hired by the client. We can always try to give them a raise, or promotion, or better projects, but it's always difficult to retain those employees that are happy but want to leave nonetheless.
 
