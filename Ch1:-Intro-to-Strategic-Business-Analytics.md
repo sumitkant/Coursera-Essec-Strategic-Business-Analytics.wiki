@@ -62,5 +62,6 @@ Normalize the variables by mean centering and diving by standard deviation. and 
 We can do ANOVA (Analysis of Variance) by let's try to notice the most prominent differences and cluster them
 1. Low Performance: 
 2. Burned Ones: The second segment has a low level of satisfaction. The good evaluations worked on lot of project, has a good utilization rate, and has been in the company for a long time. 
+3. 
 
 
