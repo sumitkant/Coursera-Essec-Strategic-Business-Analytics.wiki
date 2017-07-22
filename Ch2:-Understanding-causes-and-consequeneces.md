@@ -109,3 +109,6 @@ We can use absolute value of the z-value column to assess the importance of the 
 Satisfaction certainly explains the fact that you want to stay or not with the company. But the relationship between your evaluations and staying at the company, for instance, may go two ways. The company may decide to fire an employee if she has poor evaluations. 
 But if another employee decided to leave already, and that she's looking for the job, it may impact her performance. And there may be a delayed effect where the cause is the anticipated departure, leading to a decline in motivation, and the final consequence is a poor evaluation. This "loop of causality" will cause what we call "endogeneity" in statistics and it will result in your effects being estimated inaccurately.
 
+## Model Free Approach
+We looked at two most important effects explaining that the employees were leaving the company were the _satisfaction_ and the _number of years since the arrival of the employee_ in the company.
+
