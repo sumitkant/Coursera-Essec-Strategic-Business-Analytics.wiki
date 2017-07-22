@@ -36,3 +36,32 @@ _Be careful with correlations, because it may be driven by the most extreme obse
 ![Fitted vs actual credit score]()
 
 2. **Significance of Effects** - 
+
+![Summary]()
+
+The summary function provides all the relevant information about the model. In particular, it reports the level of statistical significance, with 
+   * '***' = very strongly significant
+   * '**' = significant
+   * '*' = only one when it's weakly significant. 
+   * '.' = significance level is very low.
+   * 'No symbol' = not significant at all. 
+
+we see that we have income, balance, and the fact that the applicant is a student or not that are very significant. 
+
+3. **Looking at Significant drivers and their signs**
+The problem is that the drivers are not directly comparable, some variables are zero or one, some are categories and some are continuous variables with different ranges. The _absolute value of the T-value column_ assesses the strength of the significance of a driver. The larger the absolute value, the better. We see that the most important driver is balance, then income, then the fact that the applicant is a student
+
+### Reporting the information
+
+By ranking them and categorizing them with colors, whether they are positive or negative we then get this table. 
+
+![Rank table]()
+
+### More visual approach
+Showing the plot of dependent variable and significant variables
+
+![balance vs credit score]()
+
+![Income vs credit score]()
+
+But never forget, that it's only an "unconditional" result, meaning that you do not take into account the other effects here, where the regression does. But as long as it's consistent with rigorous statistical approaches, this type of representation should always be preferred in practice since it helps your audience to understand the message you want to pass. 
