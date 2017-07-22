@@ -1,6 +1,6 @@
 One of the main reason to use business analytics is to understand the relationship between causes and consequences. In order to be able to act efficiently, we need to be able to anticipate the consequences of our actions.
 
-## Example 1
+# Example 1
 ### Problem
 let's imagine that we are dealing with credit risk, and that we're in charge of selecting the customers, that may or may not be granted a loan. We are looking a way to understand how to measure the **credit score** of those applicants. And then, make a decision based on this scoring. The first step is hence to understand what is driving credit scores in a quantitative and robust way. 
 
@@ -65,3 +65,47 @@ Showing the plot of dependent variable and significant variables
 ![Income vs credit score]()
 
 But never forget, that it's only an "unconditional" result, meaning that you do not take into account the other effects here, where the regression does. But as long as it's consistent with rigorous statistical approaches, this type of representation should always be preferred in practice since it helps your audience to understand the message you want to pass. 
+
+# Example 2
+
+## HR analytics
+
+## Problem
+Attrition of employees. While finding groups we did analysis for those who left the company. Let's add other employees who did not leave the company measuring same variables. We find that 17% of employees left this year and this is huge.
+
+## Variables
+* Employee satisfaction
+* Last project evaluation
+* Number of collected projects
+* Average number of hours worked per month
+* time spent with company
+* newborn in the last one year
+
+## Apporach
+### Correlation
+Using `cor` in R. Each variable is considered separately and signs are evaluated whether they are positive or negative.
+
+### Logistic Regression
+Using `glm` function in R.
+1. Assess the accuracy of model by identifying the correctly classified observations. However the accuracy is 95% on the loyal employees but 19% on the ones who left. This can be resolved by decreasing the _cutoff_.
+
+### Significance values
+![Summary HR]()
+
+Here all seems to be significant. This is probably due to the fact that with 12,000 employees in the dataset, we have a lot of observations. And something that statisticians know very well is that, as the number of observations increases, the effects all tend to be significant. As a matter of fact, when you're dealing with very "big data", say millions of observations, statistical significance usually becomes meaningless. Because even for effects that have in practice no impact, a regression  will probably find it significant statistically.
+So, let's focus instead on
+1. How important they are
+2. If the effect is positive or negative. 
+
+![importance and sign]()
+
+We can use absolute value of the z-value column to assess the importance of the variables. As with the t-value for the linear regression in the case of a logistic regression, the larger the z-value, the more important the effect is. Here _satisfaction_ is the most important variable.
+
+### reporting the effects
+
+![reporting the effects]()
+
+### Endogeneity
+Satisfaction certainly explains the fact that you want to stay or not with the company. But the relationship between your evaluations and staying at the company, for instance, may go two ways. The company may decide to fire an employee if she has poor evaluations. 
+But if another employee decided to leave already, and that she's looking for the job, it may impact her performance. And there may be a delayed effect where the cause is the anticipated departure, leading to a decline in motivation, and the final consequence is a poor evaluation. This "loop of causality" will cause what we call "endogeneity" in statistics and it will result in your effects being estimated inaccurately.
+
