@@ -112,3 +112,34 @@ But if another employee decided to leave already, and that she's looking for the
 ## Model Free Approach
 We looked at two most important effects explaining that the employees were leaving the company were the _satisfaction_ and the _number of years since the arrival of the employee_ in the company.
 
+### Time spent vs Attrition
+![time vs att non agg]()
+
+we obtain this plot and we directly see a problem. Since the variable is binary it's either 0 or 1 you have at least one, 1 and at least one0 for every year we considering from 2 to 6. Instead, We could aggregate the values and compute the mean attrition rate by years spent with the company. 
+
+![mean att vs time spent]()
+
+As time goes by employees are - as expected - more likely to leave the company. The attrition rate increases from year to year. Investigate why we cannot retain those employees. Is it because the salary doesn't increase steep enough? Is it because we fail to propose a decent career plan, it may exogenous, it may be somehow out of our hands.
+
+There is a decrease after year 5, What does that mean? Could it be that there is a non linear and non monotonous effect? Meaning that it starts increasing and then it decreases. Or could it be that it's just noise in the data? To assess it we can compute the number of observations related to each dot. 
+
+![obs in att vs time spent]()
+
+this last group has 512 observations. Even though it is the smaller one, we cannot really say that it should be disregarded. It may actually be an interesting case of self selection, those who stay even after passing threshold of 5 years are those who will stay even longer. 
+
+### Satisfaction vs Attrition
+So, to be able to plot it on a graph in the same fashion as what we did before, with the time spent, let's rank the satisfaction from the most satisfied employees to the least satisfied ones. And let's compute again the average attrition rate by groups of similar satisfaction ranking. 
+
+![Satisfaction vs Attrition plot]()
+
+Here we have 4 groups
+1. The very satisfied employees. low risk of leaving the company
+2. "it's okay" employees. low risk of leaving the company
+3. The employees that are satisfied but still not enough seem to present a higher risk of leaving than other employees that are more or less satisfied. Good performers, but either they worked too hard and were burned out or they were probably recruited directly by the client.
+4. Very unsatisfied employees. As expected, those guys report a very high level of attrition and we should do something about it. 
+
+## Summary
+1. Build a Reliable Model
+2. Indeitify the most important factors
+3. Report the relationship with outcome visually.
+4. Use model free representation of results.
